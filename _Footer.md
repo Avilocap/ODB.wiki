@@ -4,6 +4,6 @@
 
 ***
 
-:notebook_with_decorative_cover: COSAS POR HACER Y PREGUNTAS:
+:notebook_with_decorative_cover: //TODO & Q/A:
 - [x] Finish my changes
 
