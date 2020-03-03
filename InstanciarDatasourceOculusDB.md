@@ -1,4 +1,4 @@
-1. Instalamos MySQL Server 8.
+1. Instalamos [MySQL Community Server 8.0.19](https://dev.mysql.com/downloads/mysql/).
 
 2. Abrimos una consola de mysql:
 `mysql -u root -p` y la contraseña que hemos configurado en la instalación.
