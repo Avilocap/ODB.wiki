@@ -1,4 +1,4 @@
-1. Instalamos [MySQL Community Server 8.0.19](https://dev.mysql.com/downloads/mysql/).
+1. Instalamos [MySQL Community Server 8.0.19](https://dev.mysql.com/downloads/mysql/). Seguimos los pasos y creamos una contraseña temporal para el usuario root.
 
 2. Abrimos una consola de mysql:
 `mysql -u root -p` y la contraseña que hemos configurado en la instalación.
