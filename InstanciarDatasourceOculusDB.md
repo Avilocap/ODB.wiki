@@ -1,0 +1,14 @@
+1. Instalamos MySQL Server 8.
+
+2. Abrimos una consola de mysql:
+`mysql -u root -p` y la contraseña que hemos configurado en la instalación.
+
+3. Cambiamos la contraseña de root:
+`UPDATE mysql.user SET authentication_string='password' WHERE user='root' and host='localhost';`
+
+4. Creamos la base de datos de nuestro proyecto:
+`CREATE DATABASE IF NOT EXISTS oculusdb;
+ALTER DATABASE oculusdb   DEFAULT CHARACTER SET utf8   DEFAULT COLLATE utf8_general_ci;
+CREATE USER 'oculusdb'@'%' IDENTIFIED BY 'oculusdb';
+GRANT ALL PRIVILEGES ON *.* TO 'oculusdb'@'%' WITH GRANT OPTION;`
+
