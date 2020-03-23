@@ -11,13 +11,13 @@ mvn spring-javaformat:apply
 `    
 mvn -B validate --file pom.xml
 `
-- Correr tests
+- Correr tests:
 
 `
 mvn -B test --file pom.xml
 `
 
-- Crear .jar
+- Crear .jar:
 
 `
 mvn -B package -DskipTests --file pom.xml
