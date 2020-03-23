@@ -2,20 +2,16 @@
 
 For more information see: https://help.github.com/actions/language-and-framework-guides/building-and-testing-java-with-maven
 
-`
-name: Java CI with Maven
 
+name: Java CI with Maven
 on:
   push:
     branches: [ master ]
   pull_request:
     branches: [ master ]
-
 jobs:
   validate:
-
     runs-on: macos-latest
-
     steps:
       - uses: actions/checkout@v2
       - name: Set up JDK 1.8
@@ -78,4 +74,4 @@ jobs:
       - name: Format
         run: mvn spring-javaformat:apply
       - name: Build with Maven
-        run: mvn -T 4 -Dspring.profiles.active=hsqldb -DskipTests spring-boot:run`
+        run: mvn -T 4 -Dspring.profiles.active=hsqldb -DskipTests spring-boot:run
